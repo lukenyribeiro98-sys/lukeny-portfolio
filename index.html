@@ -1,1 +1,246 @@
 
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <title>Lukeny | Portfólio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #080b14;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #20283a;
+    }
+
+    .logo {
+      color: #38a5ff;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #38a5ff;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero span {
+      color: #38a5ff;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 8vw, 65px);
+      margin: 15px 0;
+    }
+
+    .hero p {
+      color: #aab2c5;
+      max-width: 550px;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 13px 25px;
+      background: #1677e8;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #38a5ff;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 30px;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+      color: #aab2c5;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111827;
+      border: 1px solid #26334b;
+      border-radius: 12px;
+      padding: 25px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      border-color: #38a5ff;
+    }
+
+    .card h3 {
+      color: #38a5ff;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aab2c5;
+    }
+
+    .contact {
+      text-align: center;
+      color: #aab2c5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #20283a;
+      color: #78849a;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">LUKENY.</div>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <span>OLÁ! BEM-VINDO AO MEU PORTFÓLIO</span>
+
+      <h1>Sou <span>Lukeny</span></h1>
+
+      <p>
+        Estudante, apaixonado por tecnologia,
+        programação e inteligência artificial.
+        Sempre a aprender e a criar coisas novas.
+      </p>
+
+      <a href="#projetos" class="btn">
+        Conhecer os meus projetos
+      </a>
+    </section>
+
+    <section id="sobre">
+      <h2 class="section-title">Sobre Mim</h2>
+
+      <p class="about">
+        Sou um estudante interessado no mundo da tecnologia.
+        Gosto de descobrir novas ferramentas, aprender
+        programação e desenvolver projetos digitais.
+        O meu objetivo é transformar ideias em realidade.
+      </p>
+    </section>
+
+    <section id="projetos">
+      <h2 class="section-title">Os Meus Projetos</h2>
+
+      <div class="projects">
+
+        <div class="card">
+          <h3>LUKENY AI</h3>
+          <p>
+            Um projeto de inteligência artificial
+            desenvolvido para conversar e ajudar pessoas.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>WhatsApp Chatbot</h3>
+          <p>
+            Um assistente virtual criado para
+            interagir e responder às mensagens.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Novos Projetos</h3>
+          <p>
+            Novas ideias e experiências tecnológicas
+            em desenvolvimento.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contacto" class="contact">
+      <h2 class="section-title">Vamos conversar?</h2>
+      <p>Obrigado por visitares o meu portfólio!</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Lukeny. Todos os direitos reservados.
+  </footer>
+
+</body>
+  </html>
+  
